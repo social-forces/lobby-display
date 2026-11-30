@@ -2,10 +2,10 @@
   "slides": [
     {
       "type": "finding",
-      "hook": "Chinese music taste splits into six camps, with two kinds of high status: state-honored traditional music and selective foreign pop. Hong Kong and Taiwan classics sit mid-tier.",
-      "title": "Music divisions and cultural hierarchy in China: how transnational, political, and historical forces shape symbolic boundaries",
-      "authors": "Gordon C Li",
-      "doi_url": "doi.org/10.1093/sf/soag158"
+      "hook": "What keeps a friendship across class lines alive isn't the help that flows one way. It's how friends handle the gap: joking about it, setting it aside, or talking it through.",
+      "title": "Class diplomacy: cross-class friendship, social mobility, and the promise of symbolic exchange",
+      "authors": "Sam Friedman and Rose Butler",
+      "doi_url": "doi.org/10.1093/sf/soag165"
     },
     {
       "type": "article",
@@ -17,11 +17,11 @@
     },
     {
       "type": "book_review",
-      "book_title": "White Flank: Organizing White People for Racial Justice",
+      "book_title": "The Price of Justice: Money and the Limits of Sexual Violence Lawsuits",
       "book_author": "",
       "book_year": "",
       "reviewer": "",
-      "doi_url": "doi.org/10.1093/sf/soag162",
+      "doi_url": "doi.org/10.1093/sf/soag168",
       "cover": ""
     },
     {
@@ -35,10 +35,10 @@
     },
     {
       "type": "finding",
-      "hook": "You might expect parenthood to reshape careers the same way everywhere. Not in China: mothers lose supervisory roles in private firms, while fathers gain them only in state jobs.",
-      "title": "Workplace authority in China: gender, parenthood, and work sectors",
-      "authors": "Manlin Cai",
-      "doi_url": "doi.org/10.1093/sf/soag157"
+      "hook": "Chinese music taste splits into six camps, with two kinds of high status: state-honored traditional music and selective foreign pop. Hong Kong and Taiwan classics sit mid-tier.",
+      "title": "Music divisions and cultural hierarchy in China: how transnational, political, and historical forces shape symbolic boundaries",
+      "authors": "Gordon C Li",
+      "doi_url": "doi.org/10.1093/sf/soag158"
     },
     {
       "type": "article",
@@ -50,11 +50,11 @@
     },
     {
       "type": "book_review",
-      "book_title": "Dribbling Divides: Football, Islam, and Identity",
+      "book_title": "White Flank: Organizing White People for Racial Justice",
       "book_author": "",
       "book_year": "",
-      "reviewer": "Amir Marvasti",
-      "doi_url": "doi.org/10.1093/sf/soag164",
+      "reviewer": "",
+      "doi_url": "doi.org/10.1093/sf/soag162",
       "cover": ""
     },
     {
@@ -68,10 +68,10 @@
     },
     {
       "type": "finding",
-      "hook": "What shapes a man's happiness after a move for work isn't his own paycheck. It's whether his partner's share of household earnings goes up.",
-      "title": "Beyond economic bargaining power? Work-related internal migration and subjective well-being in couples",
-      "authors": "Elias Hofmann, Nico Stawarz, Nicolai Netz, and Heiko Rüger",
-      "doi_url": "doi.org/10.1093/sf/soag153"
+      "hook": "You might expect parenthood to reshape careers the same way everywhere. Not in China: mothers lose supervisory roles in private firms, while fathers gain them only in state jobs.",
+      "title": "Workplace authority in China: gender, parenthood, and work sectors",
+      "authors": "Manlin Cai",
+      "doi_url": "doi.org/10.1093/sf/soag157"
     },
     {
       "type": "article",
@@ -79,6 +79,39 @@
       "authors": "Manlin Cai",
       "snippet": "Workplace authority is a key individual and organizational resource to which women typically have more limited access than men. Yet, less is known about how parenthood shapes this gender disparity and how the relationship varies across employment regimes.",
       "doi_url": "doi.org/10.1093/sf/soag157",
+      "pub_date": "2026-11-03"
+    },
+    {
+      "type": "book_review",
+      "book_title": "Dribbling Divides: Football, Islam, and Identity",
+      "book_author": "",
+      "book_year": "",
+      "reviewer": "Amir Marvasti",
+      "doi_url": "doi.org/10.1093/sf/soag164",
+      "cover": ""
+    },
+    {
+      "type": "classic",
+      "source": "most_cited",
+      "rank": "3",
+      "title": "Housework: Who Did, Does or Will Do It, and How Much Does It Matter?",
+      "authors": "S. M. Bianchi, L. C. Sayer, M. A. Milkie, and J. P. Robinson",
+      "snippet": "",
+      "doi_url": "doi.org/10.1093/sf/sos120"
+    },
+    {
+      "type": "finding",
+      "hook": "What shapes a man's happiness after a move for work isn't his own paycheck. It's whether his partner's share of household earnings goes up.",
+      "title": "Beyond economic bargaining power? Work-related internal migration and subjective well-being in couples",
+      "authors": "Elias Hofmann, Nico Stawarz, Nicolai Netz, and Heiko Rüger",
+      "doi_url": "doi.org/10.1093/sf/soag153"
+    },
+    {
+      "type": "article",
+      "title": "Music divisions and cultural hierarchy in China: how transnational, political, and historical forces shape symbolic boundaries",
+      "authors": "Gordon C Li",
+      "snippet": "This study maps the division of music in China and examines the mechanisms underlying its formation. Methodologically, it introduces multidimensional item response theory (MIRT), a latent-trait approach rarely used in cultural sociology, to identify the social divisions of taste before examining their social stratification through regression analysis.",
+      "doi_url": "doi.org/10.1093/sf/soag158",
       "pub_date": "2026-11-03"
     },
     {
@@ -93,11 +126,11 @@
     {
       "type": "classic",
       "source": "most_cited",
-      "rank": "3",
-      "title": "Housework: Who Did, Does or Will Do It, and How Much Does It Matter?",
-      "authors": "S. M. Bianchi, L. C. Sayer, M. A. Milkie, and J. P. Robinson",
+      "rank": "4",
+      "title": "Anti-Immigrant Prejudice in Europe: Contact, Threat Perception, and Preferences for the Exclusion of Migrants",
+      "authors": "L. M. McLaren",
       "snippet": "",
-      "doi_url": "doi.org/10.1093/sf/sos120"
+      "doi_url": "doi.org/10.1353/sof.2003.0038"
     },
     {
       "type": "finding",
@@ -108,11 +141,11 @@
     },
     {
       "type": "article",
-      "title": "Music divisions and cultural hierarchy in China: how transnational, political, and historical forces shape symbolic boundaries",
-      "authors": "Gordon C Li",
-      "snippet": "This study maps the division of music in China and examines the mechanisms underlying its formation. Methodologically, it introduces multidimensional item response theory (MIRT), a latent-trait approach rarely used in cultural sociology, to identify the social divisions of taste before examining their social stratification through regression analysis.",
-      "doi_url": "doi.org/10.1093/sf/soag158",
-      "pub_date": "2026-11-03"
+      "title": "Beyond economic bargaining power? Work-related internal migration and subjective well-being in couples",
+      "authors": "Elias Hofmann, Nico Stawarz, Nicolai Netz, and Heiko Rüger",
+      "snippet": "Bargaining theory posits that both partners’ utility shapes couples’ migration decisions. Yet, most empirical tests focus on individual incomes, thus overlooking non-economic factors in couples’ deliberations about spatial mobility.",
+      "doi_url": "doi.org/10.1093/sf/soag153",
+      "pub_date": "2026-10-28"
     },
     {
       "type": "book_review",
@@ -126,39 +159,6 @@
     {
       "type": "classic",
       "source": "most_cited",
-      "rank": "4",
-      "title": "Anti-Immigrant Prejudice in Europe: Contact, Threat Perception, and Preferences for the Exclusion of Migrants",
-      "authors": "L. M. McLaren",
-      "snippet": "",
-      "doi_url": "doi.org/10.1353/sof.2003.0038"
-    },
-    {
-      "type": "finding",
-      "hook": "Leaving a church looks like a private choice about faith. In Sweden, people were more likely to quit once others around them did, especially those with few ties to other members.",
-      "title": "Leaving together: social influence and church decline",
-      "authors": "Elis Carlberg Larsson and Peter Hedström",
-      "doi_url": "doi.org/10.1093/sf/soag150"
-    },
-    {
-      "type": "article",
-      "title": "Beyond economic bargaining power? Work-related internal migration and subjective well-being in couples",
-      "authors": "Elias Hofmann, Nico Stawarz, Nicolai Netz, and Heiko Rüger",
-      "snippet": "Bargaining theory posits that both partners’ utility shapes couples’ migration decisions. Yet, most empirical tests focus on individual incomes, thus overlooking non-economic factors in couples’ deliberations about spatial mobility.",
-      "doi_url": "doi.org/10.1093/sf/soag153",
-      "pub_date": "2026-10-28"
-    },
-    {
-      "type": "book_review",
-      "book_title": "Defending Democracy in the European Parliament: An Institutional Drama",
-      "book_author": "",
-      "book_year": "",
-      "reviewer": "@mclem.org",
-      "doi_url": "doi.org/10.1093/sf/soag159",
-      "cover": ""
-    },
-    {
-      "type": "classic",
-      "source": "most_cited",
       "rank": "5",
       "title": "Feminist Attitudes and Support for Gender Equality: Opinion Change in Women and Men, 1974-1998",
       "authors": "C. I. Bolzendahl and D. J. Myers",
@@ -167,10 +167,10 @@
     },
     {
       "type": "finding",
-      "hook": "Religious upbringing is often linked with early motherhood. But as early births moved outside marriage, women who went to church often as kids became less likely to have a child by 24.",
-      "title": "Religion and early fertility in the United States: changes during the second demographic transition",
-      "authors": "Jeremy E Uecker and Riley S Peterson",
-      "doi_url": "doi.org/10.1093/sf/soag152"
+      "hook": "Leaving a church looks like a private choice about faith. In Sweden, people were more likely to quit once others around them did, especially those with few ties to other members.",
+      "title": "Leaving together: social influence and church decline",
+      "authors": "Elis Carlberg Larsson and Peter Hedström",
+      "doi_url": "doi.org/10.1093/sf/soag150"
     },
     {
       "type": "article",
@@ -182,11 +182,11 @@
     },
     {
       "type": "book_review",
-      "book_title": "Major Trade-Offs: The Surprising Truths About College Majors and Entry-Level Jobs",
+      "book_title": "Defending Democracy in the European Parliament: An Institutional Drama",
       "book_author": "",
       "book_year": "",
-      "reviewer": "Allison L Hurst",
-      "doi_url": "doi.org/10.1093/sf/soag160",
+      "reviewer": "@mclem.org",
+      "doi_url": "doi.org/10.1093/sf/soag159",
       "cover": ""
     },
     {
@@ -200,10 +200,10 @@
     },
     {
       "type": "finding",
-      "hook": "Girls earn higher grades than boys, often credited to maturing faster. Physical maturity explains only a sliver. Impulse control matters more, and most of the gap remains unexplained.",
-      "title": "Sex differences in academic achievement in US adolescents: the role of maturation and impulse control",
-      "authors": "Liza Reisel and Atika Khurana",
-      "doi_url": "doi.org/10.1093/sf/soag120"
+      "hook": "Religious upbringing is often linked with early motherhood. But as early births moved outside marriage, women who went to church often as kids became less likely to have a child by 24.",
+      "title": "Religion and early fertility in the United States: changes during the second demographic transition",
+      "authors": "Jeremy E Uecker and Riley S Peterson",
+      "doi_url": "doi.org/10.1093/sf/soag152"
     },
     {
       "type": "article",
@@ -211,6 +211,39 @@
       "authors": "Elis Carlberg Larsson and Peter Hedström",
       "snippet": "Church membership has declined across much of the Western world in recent decades. Existing research has identified individual characteristics that affect individuals’ likelihood of leaving their churches, but far less is known about how social interactions influence church decline.",
       "doi_url": "doi.org/10.1093/sf/soag150",
+      "pub_date": "2026-10-20"
+    },
+    {
+      "type": "book_review",
+      "book_title": "Major Trade-Offs: The Surprising Truths About College Majors and Entry-Level Jobs",
+      "book_author": "",
+      "book_year": "",
+      "reviewer": "Allison L Hurst",
+      "doi_url": "doi.org/10.1093/sf/soag160",
+      "cover": ""
+    },
+    {
+      "type": "classic",
+      "source": "most_read",
+      "rank": "2",
+      "title": "The global rise in children’s attention-deficit/hyperactivity disorder prevalence: a macro-sociological explanation",
+      "authors": "Irem Tuncer-Ebetürk, Jessica Kim, and Yasemin Nuhoğlu Soysal",
+      "snippet": "In the past three decades, the global diagnosis rate of attention-deficit/hyperactivity disorder (ADHD) has grown drastically. While existing sociological studies demonstrate the complexity of ADHD diagnoses and treatment in specific national contexts, their ability to explain ADHD’s global growth is limited.",
+      "doi_url": "doi.org/10.1093/sf/soaf153"
+    },
+    {
+      "type": "finding",
+      "hook": "Girls earn higher grades than boys, often credited to maturing faster. Physical maturity explains only a sliver. Impulse control matters more, and most of the gap remains unexplained.",
+      "title": "Sex differences in academic achievement in US adolescents: the role of maturation and impulse control",
+      "authors": "Liza Reisel and Atika Khurana",
+      "doi_url": "doi.org/10.1093/sf/soag120"
+    },
+    {
+      "type": "article",
+      "title": "Structuralizing the stress process: states as contextual determinants of stress and mental health",
+      "authors": "Rachel Donnelly, Zhe Zhang, Mateo P Farina, and Blake W Powell",
+      "snippet": "Despite growing evidence that policy environments influence mental health, we have limited knowledge of how policy environments influence the stress processes that shape mental health. This study develops and tests a theoretical framework that structuralizes the stress process model by explicating how the state policy context (1) directly influences mental health, (2) indirectly influences mental health via stress exposure, and (3) mitigates the impact of stressors on mental health.",
+      "doi_url": "doi.org/10.1093/sf/soag151",
       "pub_date": "2026-10-20"
     },
     {
@@ -225,39 +258,6 @@
     {
       "type": "classic",
       "source": "most_read",
-      "rank": "2",
-      "title": "The global rise in children’s attention-deficit/hyperactivity disorder prevalence: a macro-sociological explanation",
-      "authors": "Irem Tuncer-Ebetürk, Jessica Kim, and Yasemin Nuhoğlu Soysal",
-      "snippet": "In the past three decades, the global diagnosis rate of attention-deficit/hyperactivity disorder (ADHD) has grown drastically. While existing sociological studies demonstrate the complexity of ADHD diagnoses and treatment in specific national contexts, their ability to explain ADHD’s global growth is limited.",
-      "doi_url": "doi.org/10.1093/sf/soaf153"
-    },
-    {
-      "type": "finding",
-      "hook": "Who counts as Indigenous in Mexico can change in a single generation. About 1 in 6 Mexicans classify themselves differently than their parents, and lost language pulls many away.",
-      "title": "Reproduction, rejection, or adoption of indigeneity? Intergenerational patterns of ethnic classification in contemporary Mexico",
-      "authors": "Braulio Güémez",
-      "doi_url": "doi.org/10.1093/sf/soag117"
-    },
-    {
-      "type": "article",
-      "title": "Structuralizing the stress process: states as contextual determinants of stress and mental health",
-      "authors": "Rachel Donnelly, Zhe Zhang, Mateo P Farina, and Blake W Powell",
-      "snippet": "Despite growing evidence that policy environments influence mental health, we have limited knowledge of how policy environments influence the stress processes that shape mental health. This study develops and tests a theoretical framework that structuralizes the stress process model by explicating how the state policy context (1) directly influences mental health, (2) indirectly influences mental health via stress exposure, and (3) mitigates the impact of stressors on mental health.",
-      "doi_url": "doi.org/10.1093/sf/soag151",
-      "pub_date": "2026-10-20"
-    },
-    {
-      "type": "book_review",
-      "book_title": "Walmart: Made in China",
-      "book_author": "",
-      "book_year": "",
-      "reviewer": "@christilly.bsky.social",
-      "doi_url": "doi.org/10.1093/sf/soag147",
-      "cover": ""
-    },
-    {
-      "type": "classic",
-      "source": "most_read",
       "rank": "3",
       "title": "Colonial legacy and contemporary civil violence: a global study from 1960 to 2018",
       "authors": "Christopher Kollmeyer",
@@ -266,10 +266,10 @@
     },
     {
       "type": "finding",
-      "hook": "Is a temporary job better than no job for family life? Not by much. In Britain, temporary work brings its own insecurity, delaying family formation and destabilizing couples who live together.",
-      "title": "Nonstandard work, nonstandard lives? Temporary employment, unemployment, and family transitions",
-      "authors": "Hande Inanc",
-      "doi_url": "doi.org/10.1093/sf/soag149"
+      "hook": "Who counts as Indigenous in Mexico can change in a single generation. About 1 in 6 Mexicans classify themselves differently than their parents, and lost language pulls many away.",
+      "title": "Reproduction, rejection, or adoption of indigeneity? Intergenerational patterns of ethnic classification in contemporary Mexico",
+      "authors": "Braulio Güémez",
+      "doi_url": "doi.org/10.1093/sf/soag117"
     },
     {
       "type": "article",
@@ -281,10 +281,10 @@
     },
     {
       "type": "finding",
-      "hook": "In Sweden, children of immigrants face higher unemployment mainly because they lose jobs more often, not because they have a harder time getting hired.",
-      "title": "Beyond hiring: the dynamics of ethnic disparities in unemployment",
-      "authors": "Raffaele Grotti, Siddartha Aradhya, and Juho Härkönen",
-      "doi_url": "doi.org/10.1093/sf/soag121"
+      "hook": "Is a temporary job better than no job for family life? Not by much. In Britain, temporary work brings its own insecurity, delaying family formation and destabilizing couples who live together.",
+      "title": "Nonstandard work, nonstandard lives? Temporary employment, unemployment, and family transitions",
+      "authors": "Hande Inanc",
+      "doi_url": "doi.org/10.1093/sf/soag149"
     },
     {
       "type": "article",
@@ -296,10 +296,10 @@
     },
     {
       "type": "finding",
-      "hook": "Does moving help kids escape poor neighborhoods? In Sweden, childhood moves tend to hurt, but leaving a disadvantaged area for good is linked to better adult outcomes.",
-      "title": "Context disadvantage and residential mobility from early life into adulthood: impacts on socio-economic outcomes",
-      "authors": "Sergi Vidal, Maël Lecoursonnais, Riccardo Valente, and Maria Brandén",
-      "doi_url": "doi.org/10.1093/sf/soag125"
+      "hook": "In Sweden, children of immigrants face higher unemployment mainly because they lose jobs more often, not because they have a harder time getting hired.",
+      "title": "Beyond hiring: the dynamics of ethnic disparities in unemployment",
+      "authors": "Raffaele Grotti, Siddartha Aradhya, and Juho Härkönen",
+      "doi_url": "doi.org/10.1093/sf/soag121"
     },
     {
       "type": "article",
@@ -311,10 +311,10 @@
     },
     {
       "type": "finding",
-      "hook": "Two paychecks usually beat one. But among affluent American families, one breadwinner working very long hours now rivals two earners, a shift that rewards traditional gender roles.",
-      "title": "One overworking breadwinner or two earners? Family economic standard of living by breadwinner arrangement, 1960 to 2018–2022",
-      "authors": "Andrew Taeho Kim",
-      "doi_url": "doi.org/10.1093/sf/soag122"
+      "hook": "Does moving help kids escape poor neighborhoods? In Sweden, childhood moves tend to hurt, but leaving a disadvantaged area for good is linked to better adult outcomes.",
+      "title": "Context disadvantage and residential mobility from early life into adulthood: impacts on socio-economic outcomes",
+      "authors": "Sergi Vidal, Maël Lecoursonnais, Riccardo Valente, and Maria Brandén",
+      "doi_url": "doi.org/10.1093/sf/soag125"
     },
     {
       "type": "article",
@@ -326,17 +326,17 @@
     },
     {
       "type": "finding",
+      "hook": "Two paychecks usually beat one. But among affluent American families, one breadwinner working very long hours now rivals two earners, a shift that rewards traditional gender roles.",
+      "title": "One overworking breadwinner or two earners? Family economic standard of living by breadwinner arrangement, 1960 to 2018–2022",
+      "authors": "Andrew Taeho Kim",
+      "doi_url": "doi.org/10.1093/sf/soag122"
+    },
+    {
+      "type": "finding",
       "hook": "Do fathers who take parental leave earn less? Yes, and the gap grows with longer leave. Most of it comes from working fewer hours afterward.",
       "title": "Do caring fathers earn less? Earnings consequences of fathers’ parental leave use",
       "authors": "Corinna Frodermann, Ann-Christin Bächmann, and Andreas Filser",
       "doi_url": "doi.org/10.1093/sf/soag126"
-    },
-    {
-      "type": "finding",
-      "hook": "Remote work is usually pitched as a perk for younger workers. But older Britons who work from home plan to retire later, and the link is strongest for women.",
-      "title": "Working from home among older adults in the UK: examining its link to labor market exit intentions and expected retirement age",
-      "authors": "Yanan Zhang, Sarah Harper, Senhu Wang, and Bing Gong",
-      "doi_url": "doi.org/10.1093/sf/soag123"
     }
   ]
 }
